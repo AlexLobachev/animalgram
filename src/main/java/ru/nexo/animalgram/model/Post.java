@@ -14,27 +14,5 @@ public class Post {
     private String description; // описание
     private String photoUrl; // url-адрес фотографии
 
-    public String getAuthor() {
-        return author;
-    }
 
-    public Instant getCreationDate() {
-        return creationDate;
-    }
-
-    public String getDescription() {
-        return description;
-    }
-
-    public void setDescription(String description) {
-        this.description = description;
-    }
-
-    public String getPhotoUrl() {
-        return photoUrl;
-    }
-
-    public void setPhotoUrl(String photoUrl) {
-        this.photoUrl = photoUrl;
-    }
 }
